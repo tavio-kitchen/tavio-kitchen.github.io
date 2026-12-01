@@ -18,10 +18,13 @@ const mime = {
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".pdf": "application/pdf",
   ".svg": "image/svg+xml",
   ".woff2": "font/woff2",
 };
-const publicExtensions = new Set([".png", ".svg", ".woff2"]);
+const publicExtensions = new Set([".png", ".jpg", ".jpeg", ".pdf", ".svg", ".woff2"]);
 
 const server = createServer(async (request, response) => {
   try {
